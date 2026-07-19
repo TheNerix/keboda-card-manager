@@ -34,7 +34,7 @@ Somewhere along the way, this project became much more than just code to me. It 
 ![Card Scanning Demo](docs/scan-demo.gif)
 
 ### Collection
-![Collection Card View](docs/collection-screen.jpeg)
+![Collection Card View](docs/collection-screen-card.jpeg)
 ![Collection Set View](docs/collection-screen-set.jpeg)
 
 ### Card Details
